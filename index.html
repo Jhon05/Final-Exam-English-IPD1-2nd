@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPD Final English Trainer · Random Exam Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="focusGate" class="gate">
+    <div class="gate-card">
+      <div class="uni-band">Universidad de los Andes · Inglés Doctorados 1</div>
+      <h1>Final Exam Trainer</h1>
+      <p>This trainer starts in focus mode. It adapts to your screen and keeps the content scrollable so you can answer comfortably.</p>
+      <button id="enterFocus" class="btn primary big">Enter full-screen focus mode</button>
+      <p class="small">If your browser blocks full screen, click the button again. You can still study, but the report will register focus interruptions.</p>
+    </div>
+  </div>
+
+  <div id="focusReturn" class="focus-return hidden">
+    <div>
+      <strong>Focus mode paused.</strong>
+      <span>Return to full screen to continue.</span>
+    </div>
+    <button id="restoreFocus" class="btn primary">Return to full screen</button>
+  </div>
+
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <div>
+        <h1>Final Exam English Trainer</h1>
+        <p>Sentence problems · Tenses · E-mails · Paragraphs · Connectors · Punctuation</p>
+      </div>
+      <div class="status">
+        <span id="modeLabel">Home</span>
+        <span id="timerLabel">--:--</span>
+        <span id="scoreLabel">0.0 / 5.0</span>
+      </div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-view="home">Home</button>
+      <button class="tab" data-view="review">Review</button>
+      <button class="tab" data-view="practice">Practice</button>
+      <button class="tab" data-view="exam">Final Exam</button>
+      <button class="tab" data-view="report">Reports</button>
+    </nav>
+
+    <main id="main" class="main" tabindex="0"></main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
